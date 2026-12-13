@@ -1,6 +1,10 @@
 """Tests for saveable flashcard sets - US-003 / ADR-0003.
 
-AI disclosure: written with help from Claude (Anthropic).
+AI disclosure: written with Claude (Anthropic), then run in CI.
+Prompt used: "Build saveable flashcard sets for StudyTime2 (issue #14):
+users create named sets and add flashcards from any of their documents.
+Write pytest tests for creating sets, adding and removing cards, ownership,
+login checks, and keeping set cards when AI flashcards are regenerated."
 """
 
 import uuid
