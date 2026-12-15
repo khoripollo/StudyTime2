@@ -17,9 +17,9 @@ The test cases come from the PM2.2 black-box test plan. Each one was run by hand
 
 | Result | Count | Tests |
 |---|---|---|
-| Pass | 10 | #1, #2, #3, #4, #5, #6, #7, #8, #9, #10 |
+| Pass | 10 | #1, #2, #3, #4, #5, #6, #7, #8, #9, #10, #11 |
 | Fail | 0 | none |
-| Not run | 2 | #11 and #12 (set deletion wasn't implemented as of 12/13) |
+| Not run | 1 | #12 (deleting all sets wasn't implemented as of 12/13) |
 
 ## Results
 
@@ -35,7 +35,7 @@ The test cases come from the PM2.2 black-box test plan. Each one was run by hand
 | 8 | Content extraction (TyKhori) | A .pptx with text on its slides | Text is extracted from each slide | After the .pptx was extracted, clicked "Generate flashcards with AI." The flashcards were built from the slide text (for example, Frances Haugen's 2021 leak and how Facebook's algorithm scores "meaningful social interactions"). | **Pass** |
 | 9 | File size limit (Nyla) | big.pdf (25 MB) | Rejected with "File is too large (max 20MB)" | Uploaded big.pdf. The app rejected it and showed "File is too large (max 20MB)." Nothing was added, and the app kept working. | **Pass** |
 | 10 | Corrupted file upload (Nyla) | broken.pptx (a text file renamed to .pptx) | Rejected or marked as failed, without crashing | Uploaded broken.pptx. The app accepted the upload, then marked it "extraction_failed" in the document list. The app didn't crash, and the other documents were unaffected. | **Pass** |
-| 11 | Flashcard set deletion (Daria) | None | The set is gone from the user's view and the database | Not run. Set deletion (US-004) hadn't been implemented as of 12/13: there was no pull request and no delete-set feature in the app. | Not run |
+| 11 | Flashcard set deletion (Daria) | A set "Delete test" with one card | The set is gone from the user's view and the database | On 12/14, on the PR #27 branch, opened "Delete test" and clicked "Delete set." Clicking Cancel left the set unchanged. Clicking OK deleted the set and returned to Flashcard sets, where it no longer appeared. The card was still on its document's flashcard page. | **Pass** |
 | 12 | All flashcard sets deletion (Daria) | None | No sets left in the user's view or the database | Not run. Set deletion (US-004) hadn't been implemented as of 12/13: there was no pull request and no delete-set feature in the app. | Not run |
 
 ## Notes
