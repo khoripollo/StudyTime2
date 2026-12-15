@@ -18,3 +18,12 @@ As a student, I want to choose a display theme and have StudyTime remember it so
 Backend: `backend/tests/test_theme.py`. Manually verify the appearance, refresh, logout/login and account isolation in the browser.
 
 AI assistance: ChatGPT helped draft the requirement from the PM2.4 team plan on December 9, 2026. Review against the course agent template before submission.
+
+## Original Acceptance Criteria and Limitations
+
+- System, Light, and Dark themes were implemented. The additional color theme from the original requirements was not implemented.
+- Theme changes are applied without a page reload after the preference is successfully saved.
+- Theme preferences are stored on the user's account and restored after logging back in.
+- System mode follows the device's appearance settings.
+- Formal WCAG AA contrast verification was not confirmed.
+- Retaining the selected theme on the login page after logout was not implemented because preferences are associated with authenticated user accounts.
