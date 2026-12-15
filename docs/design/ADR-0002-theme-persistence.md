@@ -20,3 +20,7 @@ The theme follows the authenticated account. The backend requires a database mig
 Run `backend/tests/test_theme.py` and manually check each theme, refresh and re-login. Coordinate the migration order with other feature branches before merge.
 
 AI assistance: ChatGPT helped draft this ADR from the existing code and PM2.4 plan on December 9, 2026. Review against the course agent template before submission.
+
+## Design Revision History
+
+The original design proposed storing theme preferences in the browser's localStorage without requiring backend changes. The final implementation stores preferences directly on the user's account, allowing them to persist across browsers, devices, and login sessions. This required a database migration and an authenticated API endpoint. The revised design supersedes the original localStorage-based approach.
